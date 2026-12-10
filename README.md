@@ -1,27 +1,23 @@
-# Simple Interest Calculator
+# WanderWise – Travel Recommendation Website
 
-A simple Bash-based calculator that computes simple interest from a principal amount, annual rate of interest, and time period.
+A responsive travel recommendation website built with HTML, CSS, and JavaScript.
 
-## Formula
+## Features
+- Home, About Us, and Contact Us sections
+- Search and Clear controls
+- Beach, temple, and country recommendations
+- Destination cards with descriptions and images
+- Contact form that opens the visitor's email application
+- Team-member guidance in the About Us section
 
-Simple Interest = (Principal × Rate × Time) / 100
+## Run locally
+Open `index.html` in a web browser.
 
-## Inputs
-- **Principal**: Initial amount of money.
-- **Rate**: Annual rate of interest (percentage).
-- **Time**: Time period in years.
+## Deploy with GitHub Pages
+1. Upload `index.html` and this `README.md` to the root of a public GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+4. Open the published Pages URL after deployment completes.
 
-## Example
-
-For a principal of 1000, an annual interest rate of 5%, and 2 years:
-
-`(1000 × 5 × 2) / 100 = 100`
-
-The simple interest is **100**.
-
-## Run
-
-```bash
-chmod +x simple-interest.sh
-./simple-interest.sh
-```
+## Search examples
+Enter `beach`, `temple`, or `country` and select Search. Select Clear to show all recommendations.
